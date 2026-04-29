@@ -1,0 +1,13 @@
+[package]
+name = "bsv-keygen"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+secp256k1 = "0.29"
+rand = "0.8"
+rand_chacha = "0.3"
+sha2 = "0.10"
+ripemd = "0.1"
+bs58 = "0.5"
+hex = "0.4"
